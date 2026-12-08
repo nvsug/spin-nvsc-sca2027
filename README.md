@@ -26,9 +26,9 @@ The detailed schedule and timing of the workshop will be announced soon. The sch
 
 ## Key Dates
 
-- Submission Deadline: December 15, 2026 (AoE)
-- Notification: December 31, 2026 (AoE)
-- Camera Ready Deadline: January 8, 2027 (AoE)
+- Submission Deadline: December 28, 2026 (AoE)
+- Notification: January 13, 2027 (AoE)
+- Camera Ready Deadline: January 31, 2027 (AoE)
 - Workshop: March 1, 2027
 
 ## Submissions 
@@ -58,9 +58,11 @@ SPIN-NVSC workshop uses LinkLings for submissions. To submit, please use [the su
 | John Cazes                 | TACC                                   |
 | Brandon Cook               | LBNL NERSC                             |
 | Himeshi De Silva           | NSCC                                   |
+| Pascal Jahan Elahi         | Pawsey Supercomputing Research Centre  |
 | Jorge Luis Galvez Vallejo  | Australian National University         |
 | Joe Greenseid              | NVIDIA                                 |
 | Vineeth Gutta              | NVIDIA                                 |
+| Beau Johnston              | Spectral Compute                       |
 | Adam Lavely                | LBNL NERSC                             |
 | Colin McMurtrie            | CSCS/ETH Zurich                        |
 | Gabriel Noaje              | NVIDIA                                 |
