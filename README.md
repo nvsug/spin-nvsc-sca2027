@@ -59,6 +59,7 @@ SPIN-NVSC workshop uses LinkLings for submissions. To submit, please use [the su
 | Brandon Cook               | LBNL NERSC                             |
 | Himeshi De Silva           | NSCC                                   |
 | Pascal Jahan Elahi         | Pawsey Supercomputing Research Centre  |
+| Wu-chun Feng               | Virginia Tech                          |
 | Jorge Luis Galvez Vallejo  | Australian National University         |
 | Joe Greenseid              | NVIDIA                                 |
 | Vineeth Gutta              | NVIDIA                                 |
