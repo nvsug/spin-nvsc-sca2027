@@ -62,6 +62,7 @@ SPIN-NVSC workshop uses LinkLings for submissions. To submit, please use [the su
 | Jorge Luis Galvez Vallejo  | Australian National University         |
 | Joe Greenseid              | NVIDIA                                 |
 | Vineeth Gutta              | NVIDIA                                 |
+| Toshihiro Hanawa           | The University of Tokyo                |
 | Beau Johnston              | Spectral Compute                       |
 | Adam Lavely                | LBNL NERSC                             |
 | Colin McMurtrie            | CSCS/ETH Zurich                        |
