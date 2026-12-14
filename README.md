@@ -74,6 +74,7 @@ Preparation for users and applications proceeded in two stages before official s
 | Himeshi De Silva           | NSCC                                   |
 | Pascal Jahan Elahi         | Pawsey Supercomputing Research Centre  |
 | Wu-chun Feng               | Virginia Tech                          |
+| Norihisa Fujita            | University of Tsukuba                  |
 | Jorge Luis Galvez Vallejo  | Australian National University         |
 | Joe Greenseid              | NVIDIA                                 |
 | Vineeth Gutta              | NVIDIA                                 |
