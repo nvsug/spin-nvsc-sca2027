@@ -43,7 +43,9 @@ SPIN-NVSC workshop uses LinkLings for submissions. To submit, please use [the su
 
 **Title**: Deploying HANGANG: From 8,000+ GH200 Superchips to Production AI and HPC on Korea's Flagship Supercomputer
 
-**Speaker**: Ji-Hoon Kang, Korea Institute of Science and Technology Information (KISTI)
+<img src="./assets/images/jhkang1.png" alt="Ji-Hoon Kang" width="128">
+
+**Speaker**: Dr. Ji-Hoon Kang, Korea Institute of Science and Technology Information (KISTI)
 
 **Speaker's Bio**: Dr. Ji-Hoon Kang is a Principal Researcher at the Korea Institute of Science and Technology Information (KISTI), where he serves as Director of the Supercomputing Application Support Center. In this role, he leads user support, training, application optimization, and resource allocation programs for HANGANG, Korea's sixth national supercomputer. He earned his Ph.D. in Mechanical Engineering from KAIST, specializing in molecular dynamics simulations for nanosystems. Dr. Kang has led multiple national HPC projects, authored numerous journal and conference papers, and multiple patents. His research focuses on high-performance computing (HPC) applications, including scalable numerical methods, HPC-based quantum circuit simulations, and parallel solvers for computational fluid dynamics.
 
