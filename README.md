@@ -33,11 +33,23 @@ The detailed schedule and timing of the workshop will be announced soon. The sch
 
 ## Submissions 
 
-SPIN-NVSC is accepting papers up to 10 pages. The page limit includes all references and appendices.
+SPIN-NVSC is accepting short papers (max. 10 pages) and long papers (max. 18 pages). The page limit includes all references and appendices.
 
 The paper submission format should follow the instructions provided for regular SCA papers, available [here](https://sca27.sc-asia.org/submit/call-for-papers/).
 
 SPIN-NVSC workshop uses LinkLings for submissions. To submit, please use [the submission system](https://ssl.linklings.net/conferences/SCAsia) and select "Workshop Papers - Submission Form" and then "State of Practice in Deploying Supercomputers with NVIDIA Superchips" in the "Select the workshop for this submission" section.
+
+## Keynote
+
+**Title**: Deploying HANGANG: From 8,000+ GH200 Superchips to Production AI and HPC on Korea's Flagship Supercomputer
+
+**Speaker**: Ji-Hoon Kang, Korea Institute of Science and Technology Information (KISTI)
+
+**Speaker's Bio**: Dr. Ji-Hoon Kang is a Principal Researcher at the Korea Institute of Science and Technology Information (KISTI), where he serves as Director of the Supercomputing Application Support Center. In this role, he leads user support, training, application optimization, and resource allocation programs for HANGANG, Korea's sixth national supercomputer. He earned his Ph.D. in Mechanical Engineering from KAIST, specializing in molecular dynamics simulations for nanosystems. Dr. Kang has led multiple national HPC projects, authored numerous journal and conference papers, and multiple patents. His research focuses on high-performance computing (HPC) applications, including scalable numerical methods, HPC-based quantum circuit simulations, and parallel solvers for computational fluid dynamics.
+
+**Abstract**: HANGANG, Korea's sixth national supercomputer, entered service at KISTI in December 2026 to address the growing computational demands of scientific simulation and AI. Built on the HPE Cray EX platform, its GPU-centered heterogeneous architecture combines 2,084 GPU nodes, each with four NVIDIA GH200 Superchips, and 800 CPU nodes, each with two AMD EPYC processors. Both partitions share 205 PB of tiered Lustre storage. The CPU partition supports workloads that are difficult to accelerate on GPUs and provides continuity for users of the previous system. The GPU partition debuted at No. 12 on the November 2026 TOP500 list with 342.6 PFlop/s on HPL, ranking first among GPU-accelerated systems in Asia and third among GH200-based systems on the list.
+Deploying HANGANG meant changing nearly every layer of the environment at once: from CPU-centered computing to GPU acceleration, from x86 to Arm in the GPU partition, from 100 Gb/s Omni-Path to 400 Gb/s Slingshot with up to 1.6 Tb/s per GPU node, and from indirect to direct liquid cooling. The service model changed as well, as KISTI redesigned resource allocation to support national strategic R&D and industrial innovation in addition to open research. All of this had to proceed while the previous system continued serving users. This talk shares practical lessons from procurement under GPU price volatility, construction of a 15 MW facility next to an operating supercomputer, full-scale acceptance testing, and the alignment of allocation policy with a GPU-centered architecture.
+Preparation for users and applications proceeded in two stages before official service. First, an early access program on the pilot system combined the KISTI Open Hackathon and training programs, providing early experience to a limited group of users. Application preparation and performance benchmarking were also supported through the KISTI–HPE–NVIDIA Center of Excellence. We discuss application portability, parallel scalability, and GPU utilization, showing where GH200 delivers clear gains and where application characteristics limit those gains. In the second stage, following system acceptance, a four-week beta test program opened the full system to about 600 users from 190 projects and 64 institutions. Participants ran production-scale simulation and AI workloads, with AI accounting for more than 60% of total run time. We conclude by examining how user feedback shaped production service policies and technical support, and what these experiences suggest for enabling research that combines large-scale simulation with scientific AI.
 
 ## Committee
 
