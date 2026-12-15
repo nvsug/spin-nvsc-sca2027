@@ -33,7 +33,7 @@ The detailed schedule and timing of the workshop will be announced soon. The sch
 
 ## Submissions 
 
-SPIN-NVSC is accepting short papers (max. 10 pages) and long papers (max. 18 pages). The page limit includes all references and appendices.
+SPIN-NVSC is accepting **short papers (max. 10 pages)** and **full papers (max. 18 pages)**. The page limit includes all references and appendices.
 
 The paper submission format should follow the instructions provided for regular SCA papers, available [here](https://sca27.sc-asia.org/submit/call-for-papers/).
 
@@ -81,7 +81,6 @@ Preparation for users and applications proceeded in two stages before official s
 | Toshihiro Hanawa           | The University of Tokyo                |
 | Beau Johnston              | Spectral Compute                       |
 | Adam Lavely                | LBNL NERSC                             |
-| Colin McMurtrie            | CSCS/ETH Zurich                        |
 | Gabriel Noaje              | NVIDIA                                 |
 
 <!--## Agenda
